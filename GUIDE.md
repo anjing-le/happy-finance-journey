@@ -36,7 +36,7 @@ The framework exists. All twelve chapters in the [learning outline](knowledge/RE
 - [x] Complete text drafts for the existing twelve chapters.
 - [x] Retain Chapter 1's thirteen images and add illustrations for the 104 knowledge points in Chapters 2–12.
 - [x] Prepare a complete Chapter 2 revision candidate: all 16 explanations and 16 new illustrations, retaining the previous version.
-- [ ] Review Chapter 2 together and refine it from learner feedback.
+- [x] User approved Chapter 2 and authorized completing the remaining knowledge illustrations in the same direction.
 - [ ] Update text, images and the Anjing finance Skill from learning feedback.
 - [ ] Choose the first real financial question, necessary knowledge and verification method.
 - [x] Review all 158 local video transcripts against the 13 practice entries: 7 learning drafts, 2 contextual or uncertain leads, and 4 entries without reliable matching material; name source video titles on each supported page.
@@ -117,3 +117,7 @@ Added practice 14, [Lvmao Dayang Zaocha](practices/14-lvmao-dayang-zaocha.md), f
 ## Complete Chapter 2 revision (2026-12-02)
 
 Candlesticks and Market Structure retains its original 16 knowledge points and order. All explanations have been revised and all 16 illustrations replaced with new white-paper crayon diagrams. Concrete hypothetical examples connect prices, candle direction, swing structure, trends and key price zones. Previous text and images, full prompts, corrections and checks are retained. This is a learning revision awaiting user feedback, not learner approval or trading validation.
+
+## Remaining knowledge revision (2026-12-02)
+
+The authorized scope is the other12 points in Chapter1 and88 points in Chapters3–12,100 in total. Retain stockv8 and all Chapter2 revisions. The first20 illustrations in Chapters1 and3 have been inspected and integrated; other chapters are progressing in order. Chapter2 approval does not imply item-by-item approval or trading validation of remaining material.
