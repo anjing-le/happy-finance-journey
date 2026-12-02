@@ -35,7 +35,8 @@ The framework exists. All twelve chapters in the [learning outline](knowledge/RE
 
 - [x] Complete text drafts for the existing twelve chapters.
 - [x] Retain Chapter 1's thirteen images and add illustrations for the 104 knowledge points in Chapters 2–12.
-- [ ] Starting with Chapter 2, Candlesticks and Market Structure, learn each point together and revise explanations.
+- [x] Prepare a complete Chapter 2 revision candidate: all 16 explanations and 16 new illustrations, retaining the previous version.
+- [ ] Review Chapter 2 together and refine it from learner feedback.
 - [ ] Update text, images and the Anjing finance Skill from learning feedback.
 - [ ] Choose the first real financial question, necessary knowledge and verification method.
 - [x] Review all 158 local video transcripts against the 13 practice entries: 7 learning drafts, 2 contextual or uncertain leads, and 4 entries without reliable matching material; name source video titles on each supported page.
@@ -112,3 +113,7 @@ The desktop pilot now allocates the viewport height explicitly: the index compre
 ## Latest practice addition
 
 Added practice 14, [Lvmao Dayang Zaocha](practices/14-lvmao-dayang-zaocha.md), from the closing explanation in the 1130 video. The article keeps the source title and separates MACD position, the 5/18-day moving-average crossover, the opening price of the crossover candle, and the stated 60-month moving-average context. No numeric thresholds or live-trading validation are invented.
+
+## Complete Chapter 2 revision (2026-12-02)
+
+Candlesticks and Market Structure retains its original 16 knowledge points and order. All explanations have been revised and all 16 illustrations replaced with new white-paper crayon diagrams. Concrete hypothetical examples connect prices, candle direction, swing structure, trends and key price zones. Previous text and images, full prompts, corrections and checks are retained. This is a learning revision awaiting user feedback, not learner approval or trading validation.
